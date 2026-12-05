@@ -46,5 +46,9 @@ bool isEmptysong(adrplaylist p);
 adrsongs createElemSongs(string title, string artist, string genre, int durm, int durs);
 void addPlaylist(ListPlaylist &L, adrplaylist p);
 void addSong(ListPlaylist &L, adrsongs s, string title);
+void deletePlaylist(ListPlaylist &L, string title);
+void deleteSong(ListPlaylist &L, string titleplaylist, string titlesong);
+adrplaylist searchPlaylist(ListPlaylist L, string title);
+adrsongs searchSong(ListPlaylist L, string title, string stitle);
 
 #endif // PLAYLISTSTRUCT_H_INCLUDED
