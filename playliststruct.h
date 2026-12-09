@@ -11,8 +11,8 @@ struct songs{
     string title;
     string artist;
     string genre;
-    int durationm;
-    int durations;
+    string durationm;
+    string durations;
 };
 
 struct elemsongs {
@@ -43,12 +43,13 @@ void CreatePlaylistList(ListPlaylist &L);
 bool isEmptyPlaylist(ListPlaylist L);
 adrplaylist createElemPlaylist(string title, string desc, string creator);
 bool isEmptysong(adrplaylist p);
-adrsongs createElemSongs(string title, string artist, string genre, int durm, int durs);
+adrsongs createElemSongs(string title, string artist, string genre, string durm, string durs);
 void addPlaylist(ListPlaylist &L, adrplaylist p);
 void addSong(ListPlaylist &L, adrsongs s, string title);
 void deletePlaylist(ListPlaylist &L, string title);
 void deleteSong(ListPlaylist &L, string titleplaylist, string titlesong);
 adrplaylist searchPlaylist(ListPlaylist L, string title);
 adrsongs searchSong(ListPlaylist L, string title, string stitle);
+void displaySongsinPlaylist(ListPlaylist L, adrplaylist p);
 
 #endif // PLAYLISTSTRUCT_H_INCLUDED
